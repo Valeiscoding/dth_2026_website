@@ -101,6 +101,9 @@ font-family: "Rubik 80s Fade", system-ui;
   color: rgba(132, 3, 137, 0.782);
 }
 
+h2 { 
+  color: rgba(29, 227, 249, 0.909) }
+
 h3 {
   color: #8eef39;
 }
@@ -269,9 +272,6 @@ main img {
   transform: scale(1);
 }
 
-#page_two h2 { color: rgba(29, 227, 249, 0.909) }
-#page_one h2 { color: rgba(29, 227, 249, 0.909) }
-
 #page_three img:not(.CarImg) {
   width: 50%;
   transition: width .3s;
@@ -302,5 +302,14 @@ main img {
 }
 
 #page_three .lightText:hover {
+  border-color: #a7ec96;
+}
+
+#page_four .lightText {
+  border: 2px solid #333;
+  transition: border-color .3s;
+}
+
+#page_four .lightText:hover {
   border-color: #a7ec96;
 }
