@@ -187,13 +187,6 @@ footer {
   flex-shrink: 0;
 }
 
-.flex1 {
-  display: flex;
-  flex-wrap: nowrap;
-  flex-direction: row;
-  flex-shrink: 0;
-}
-
 .defaultPageMargin {
   margin: 0 10%;
 }
@@ -293,10 +286,6 @@ main img {
 #totalCount {
   align-self: center;
   margin: 0;
-}
-
-#page_four .flex1 {
-  display: none;
 }
 
 #page_three .lightText {
