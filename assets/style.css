@@ -209,7 +209,7 @@ footer {
   padding: 10px 16px;
   display: flex;
   flex-wrap: nowrap;
-  margin-right: 700px;
+  margin-right: 600px;
   padding-left: 34px;
   transition: border-color .3s;
 }
@@ -286,4 +286,12 @@ main img {
 #totalCount {
   align-self: center;
   margin: 0;
+}
+
+#page_four .carouselMain {
+  display: none;
+}
+
+#page_four .carouselBtnContainer {
+  display: none;
 }
